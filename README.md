@@ -1,1 +1,1 @@
-# AhorcadoTSW
+# Crear la clase GOD
